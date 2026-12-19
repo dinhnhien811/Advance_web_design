@@ -1,0 +1,29 @@
+.hinh {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.hinh1,
+.hinh2,
+.hinh3,
+.hinh4 {
+    width: 300px;
+    height: 300px;
+}
+
+.hinh1 {
+    background-color: blue;
+}
+
+.hinh2 {
+    background-color: yellow;
+}
+
+.hinh3 {
+    background-color: red;
+}
+
+.hinh4 {
+    background-color: purple;
+}
