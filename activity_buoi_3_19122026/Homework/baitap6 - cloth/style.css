@@ -60,9 +60,9 @@
             background-color: #2f333a;
             color: #fff;
         }
-        thead td, tbody td {
-            background-color: gray;
-            color: #000;
+        thead th, tbody td {
+            background-color: #fff;
+            color: #2f333a;
         }
         th, td {
             padding: 14px 15px;
