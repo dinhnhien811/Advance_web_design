@@ -1,16 +1,23 @@
 var id = 0;
 function add(){
-    id++;
     var pname = frm.pname.value;
     var qty = frm.qty.value;
     var price = frm.pri.value;
+
+    if(pname == "" || qty == "" || price == "" || isNaN(qty) || isNaN(price)){
+        alert("Vui lòng nhập đầy đủ thông tin và đảm bảo số lượng và giá là các số hợp lệ");
+        return;
+    }
+
+    id++;
+
     var sub = qty*price;
     var row = "<tr>"; // tạo ra 1 hàng mới với 5 cột
-    row += "<td>"+ id + "</td>"; // tạo cột 1: id
-    row += "<td>"+ pname + "</td>";
-    row += "<td>"+ qty + "</td>";
-    row += "<td>"+ price + "</td>";
-    row += "<td>"+ sub + "</td>";
+        row += "<td>"+ id + "</td>"; // tạo cột 1: id
+        row += "<td>"+ pname + "</td>";
+        row += "<td>"+ qty + "</td>";
+        row += "<td>"+ price + "</td>";
+        row += "<td>"+ sub + "</td>";
     row += "</tr>";
 
     var total = document.getElementById('total').innerHTML ;
@@ -28,3 +35,9 @@ function add(){
         document.getElementById('thead').innerHTML += row ;
         document.getElementById('tbody').innerHTML = row_total ;
 }
+
+function cancel(){
+    document.getElementById('pname').value = "";
+    document.getElementById('qty').value = "";
+    document.getElementById('pri').value = "";
+}   

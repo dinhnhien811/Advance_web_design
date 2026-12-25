@@ -56,23 +56,24 @@
             border-collapse: collapse;
             margin-top: 10px;
         }
-        thead {
+        thead th {
             background-color: #2f333a;
             color: #fff;
         }
-        thead th, tbody td {
+
+        /* Các hàng dữ liệu bên dưới */
+        tbody td {
             background-color: #fff;
             color: #2f333a;
         }
+
         th, td {
             padding: 14px 15px;
             text-align: left;
             border-bottom: 1px solid #eee;
-        }
-        th {
+            font-size: 16px;
             font-weight: 600;
         }
         tr:last-child td {
             border-bottom: none;
-            font-weight: 500;
         }
