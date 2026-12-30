@@ -22,7 +22,3 @@ var products = [
 ];
 var [ , , ,...newProducts] = products;
 console.log(newProducts);
-// [
-//     { id: 4, name: 'Iphone 15', price: 20000000 },
-//     { id: 5, name: 'Iphone 16', price: 25000000 }
-// ]
